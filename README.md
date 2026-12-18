@@ -33,8 +33,10 @@ momentum). Daily standard windows 63 / 21 days with a 5-day EMA; weekly 14 / 14 
 approximation of the JdK RRG; StockCharts' exact series is proprietary.
 
 ## Data and updates
-Daily closes from a moomoo OpenD feed, 750 sessions of history. The page is regenerated and pushed automatically every weekday:
-at 08:00, 10:00 and 16:05 ET (the 10:00 run shows today's point live; 16:05 captures the official close).
-The timestamp in the header says when it was last updated.
+Daily closes from a moomoo OpenD feed, 750 sessions of history. The page is regenerated and pushed automatically
+every day at 03:30, 07:30, 09:30, 11:30, 15:30, 16:05 (the official close), 19:30 and 23:30 ET, and at least every
+90 minutes during market hours (today's point is live while the market is open).
+The header says when it was last updated, and so does each commit message. A page left open in a browser checks for a
+new version every 5 minutes and reloads itself; on a phone, pull down to refresh if it has been in the background.
 
 *Not investment advice. Market data can be delayed or wrong; verify before acting.*
